@@ -1,0 +1,11 @@
+---
+name: bazzite-smileos
+description: "Bazzite SmileOS ULTRAKILL local build"
+base-image: ghcr.io/bazzite-io/bazzite-kde
+image-version: latest
+
+modules:
+  - type: files
+    files:
+      - source: files/usr
+        destination: /usr
