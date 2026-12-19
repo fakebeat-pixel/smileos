@@ -1,13 +1,13 @@
 set dotenv-filename := "image-template.env"
 set dotenv-load
 
-export image_name := env("IMAGE_NAME", "")
+export image_name := env("IMAGE_NAME", "smileos")
 export repo_organization := env("REPO_ORGANIZATION", "")
 export image_desc := env("IMAGE_DESC", "")
 export image_keywords := env("IMAGE_KEYWORDS", "")
 export image_logo_url := env("IMAGE_LOGO_URL", "")
-export default_tag := env("DEFAULT_TAG", "")
-export bib_image := env("BIB_IMAGE", "")
+export default_tag := env("DEFAULT_TAG", "latest")
+export bib_image := env("BIB_IMAGE", "quay.io/centos-bootc/bootc-image-builder:latest")
 
 alias build-vm := build-qcow2
 alias rebuild-vm := rebuild-qcow2
